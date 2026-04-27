@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trivia Nexus | Premium Quiz Experience</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="glass-container">
+    <div id="setup-screen" class="screen">
+      <h1>Trivia <span class="accent">Nexus</span></h1>
+      <p>Select your field of expertise</p>
+      <select id="category-select">
+        <option value="" disabled selected>Choose a category...</option>
+        <option value="9">General Knowledge</option>
+        <option value="18">Computer Science</option>
+        <option value="11">Movies & Film</option>
+        <option value="23">History</option>
+        <option value="17">Science & Nature</option>
+      </select>
+      <button id="start-game-btn" class="main-btn">Initialize Quiz</button>
+    </div>
+
+    <div id="game-screen" class="screen hidden">
+      <div class="hud">
+        <div class="hud-item">Score: <span id="score" class="accent">0</span></div>
+        <div class="progress-bar-container">
+          <div id="progress-fill"></div>
+        </div>
+      </div>
+
+      <div id="question-box">
+        <h2 id="question-text">Loading transmission...</h2>
+        <div id="answer-grid" class="grid"></div>
+      </div>
+
+      <div id="feedback" class="feedback-text"></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+
+</html>
